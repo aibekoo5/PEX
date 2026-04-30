@@ -1,0 +1,54 @@
+.sidebar {
+  width: 220px;
+  border-right: 1px solid var(--border);
+  background: var(--surface);
+  overflow-y: auto;
+  flex-shrink: 0;
+}
+
+.header {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text2);
+  padding: 16px 14px 8px;
+}
+
+.empty {
+  padding: 12px 14px;
+  font-size: 13px;
+  color: var(--text2);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px 14px;
+  background: transparent;
+  border: none;
+  border-left: 2px solid transparent;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.12s;
+  color: var(--text);
+}
+
+.row:hover { background: var(--surface2); }
+.active { background: var(--surface2); border-left-color: var(--green); }
+
+.left { display: flex; flex-direction: column; gap: 2px; }
+
+.ticker { font-size: 13px; font-weight: 600; }
+.owner { font-size: 11px; color: var(--text2); }
+.held { font-size: 10px; color: var(--purple); margin-top: 2px; }
+
+.right { text-align: right; }
+
+.price { font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
+
+.change { font-size: 11px; font-variant-numeric: tabular-nums; }
+.up { color: var(--green-light); }
+.down { color: var(--red); }

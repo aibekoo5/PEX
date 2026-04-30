@@ -1,0 +1,39 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0d0f11;
+  --surface: #161a1e;
+  --surface2: #1e2329;
+  --border: #2a2f36;
+  --text: #e8eaed;
+  --text2: #8b949e;
+  --green: #1d9e75;
+  --green-light: #26c98e;
+  --red: #e24b4a;
+  --purple: #7f77dd;
+  --accent: #1d9e75;
+  --font: 'Inter', 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+input, button, select {
+  font-family: inherit;
+  font-size: 14px;
+}
+
+button { cursor: pointer; }
+
+a { color: var(--green-light); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--surface); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }

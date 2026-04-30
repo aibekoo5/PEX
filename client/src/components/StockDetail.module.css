@@ -1,0 +1,184 @@
+.wrap {
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 720px;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.tickerBig {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.stockName {
+  font-size: 13px;
+  color: var(--text2);
+  margin-top: 4px;
+}
+.stockName span { color: var(--green-light); }
+
+.priceBlock { text-align: right; }
+
+.priceBig {
+  font-size: 32px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -1px;
+}
+
+.liveTag {
+  font-size: 11px;
+  color: var(--green);
+  margin-top: 4px;
+  letter-spacing: 0.05em;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.metric {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+
+.metricLabel {
+  font-size: 11px;
+  color: var(--text2);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 6px;
+}
+
+.metricVal {
+  font-size: 16px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.section, .ownerSection {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ownerSection {
+  background: rgba(127,119,221,0.06);
+  border: 1px solid rgba(127,119,221,0.2);
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.sectionTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text2);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ownerBadge {
+  font-size: 11px;
+  background: rgba(127,119,221,0.2);
+  color: var(--purple);
+  padding: 2px 7px;
+  border-radius: 4px;
+}
+
+.ownerNote {
+  font-size: 12px;
+  color: var(--text2);
+  line-height: 1.6;
+}
+.ownerNote code {
+  background: var(--surface2);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 11px;
+  color: var(--green-light);
+}
+
+.tradeRow {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.input {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  color: var(--text);
+  width: 160px;
+  outline: none;
+}
+.input:focus { border-color: var(--green); }
+.input::placeholder { color: #4a5568; }
+
+.buyBtn {
+  background: var(--green);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 600;
+  font-size: 14px;
+}
+.buyBtn:hover { opacity: 0.85; }
+.buyBtn:disabled { opacity: 0.5; }
+
+.sellBtn {
+  background: transparent;
+  border: 1px solid var(--red);
+  color: var(--red);
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-weight: 600;
+  font-size: 14px;
+}
+.sellBtn:hover { background: rgba(226,75,74,0.1); }
+.sellBtn:disabled { opacity: 0.5; }
+
+.updateBtn {
+  background: transparent;
+  border: 1px solid var(--purple);
+  color: var(--purple);
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-weight: 600;
+  font-size: 14px;
+}
+.updateBtn:hover { background: rgba(127,119,221,0.1); }
+.updateBtn:disabled { opacity: 0.5; }
+
+.success {
+  background: rgba(29,158,117,0.1);
+  border: 1px solid rgba(29,158,117,0.3);
+  color: var(--green-light);
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 13px;
+}
+
+.error {
+  background: rgba(226,75,74,0.1);
+  border: 1px solid rgba(226,75,74,0.3);
+  color: var(--red);
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 13px;
+}
